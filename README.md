@@ -6,7 +6,7 @@ Repositório destinado à organização dos materiais, exercícios e projetos de
 
 | Disciplina | Conteúdo |
 |---|---|
-| [Estruturas de Dados](./estruturas-de-dados/) | Projetos |
+| [Estrutura de Dados](./estrutura-de-dados/) | Projetos |
 | [Circuitos Digitais](./circuitos-digitais/) | Projetos |
 | [Banco de Dados](./banco-de-dados/) | Projetos |
 | [Linguagens Formais e Autômatos](./linguagens-formais-e-automatos/) | Projetos |
