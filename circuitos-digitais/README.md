@@ -12,6 +12,3 @@ A disciplina aborda os fundamentos da eletrônica digital, estudando a represent
 - **Circuitos combinacionais:** multiplexadores, demultiplexadores, codificadores e decodificadores.
 - **Circuitos sequenciais:** flip-flops, registradores e contadores.
 
-## Aplicações
-
-Desenvolvimento e análise de circuitos digitais utilizados em sistemas computacionais e dispositivos eletrônicos.
