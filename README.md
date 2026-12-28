@@ -1,6 +1,6 @@
 # 🎓 Ciência da Computação
 
-Repositório destinado à organização de algumas materiais, das quais projetos foram desenvolvidos durante minha graduação em **Ciência da Computação na UTFPR**.
+Repositório destinado à organização de materiais. Algumas disciplinas apresentaram projetos que foram desenvolvidos durante minha graduação em **Ciência da Computação na UTFPR**.
 
 ## 📚 Disciplinas
 
