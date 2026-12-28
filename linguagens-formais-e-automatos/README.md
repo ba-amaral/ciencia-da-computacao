@@ -15,4 +15,4 @@ A disciplina aborda os fundamentos teóricos da computação, estudando linguage
 
 ## Projetos
 
-Implementações e construções relacionados às gramáticas, autômatos e modelos computacionais estudados na disciplina.
+Implementações e construções relacionados às gramáticas e autômatos.
