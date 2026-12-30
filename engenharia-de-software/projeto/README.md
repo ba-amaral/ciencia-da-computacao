@@ -81,3 +81,9 @@ Projeto acadêmico desenvolvido por:
 **Professora:** Eliana C. M. Ishikawa
 
 **Ano:** 2026
+
+## Download do Jogo
+
+O executável do Jogo da Acentuação está disponível para download pelo Google Drive.
+
+https://drive.google.com/file/d/1dA_S9AWCOVRY990UpxZoCbuni8YyCpPl/view?usp=sharing
