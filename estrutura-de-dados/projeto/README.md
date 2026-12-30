@@ -64,8 +64,8 @@ Os arquivos auxiliares utilizados na organização original do projeto, assim co
 ## Autores
 
 - Bárbara Amaral
-- Brenno
-- Otávio
+- Brenno Marques
+- Otávio Ribeiro
 
 ---
 
